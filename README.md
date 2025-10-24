@@ -9,6 +9,10 @@
 A data-driven Excel dashboard that consolidates construction project listings to deliver market insights. The dashboard uses pivot tables, pivot charts, and simple calculated fields to produce KPIs and visualizations for stakeholders and analysts.
 
 ---
+##Screenshot
+<img width="1869" height="923" alt="Image" src="https://github.com/user-attachments/assets/337d2df6-7603-4f21-b9e6-75b06c326cff" />
+
+---
 
 ## Dataset
 - **File:** `construction_market_data_500.xlsx`  
