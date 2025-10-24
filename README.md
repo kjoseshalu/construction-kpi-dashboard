@@ -1,12 +1,3 @@
-# construction-kpi-dashboard
-
-
-#!/usr/bin/env bash
-# create_readme.sh
-# Run: bash create_readme.sh
-# This script creates README.md for the Construction Market KPI Dashboard project.
-
-cat > README.md <<'EOF'
 # Construction Market KPI Dashboard
 
 **Project:** Construction Market KPI Dashboard  
